@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.tmp/
+*_capture_sample.png
+isolation_*.png
+.test_tmp/
+ui_detection/templates/*.png
+ui_detection/templates.json

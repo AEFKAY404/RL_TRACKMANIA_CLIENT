@@ -1,0 +1,39 @@
+{
+  "templates": [
+    {
+      "name": "press",
+      "state": "press_a_to_start",
+      "file": "not-a-real-template.png",
+      "roi": [0.4, 0.6, 0.2, 0.2],
+      "threshold": 0.99
+    },
+    {
+      "name": "menu",
+      "state": "post_run_restart_menu",
+      "file": "not-a-real-menu.png",
+      "roi": [0.4, 0.6, 0.2, 0.2],
+      "threshold": 0.99
+    },
+    {
+      "name": "race",
+      "state": "race_active",
+      "file": "not-a-real-race.png",
+      "roi": [0.4, 0.6, 0.2, 0.2],
+      "threshold": 0.99
+    },
+    {
+      "name": "countdown",
+      "state": "countdown",
+      "file": "missing-countdown.png",
+      "roi": [0, 0, 1, 1],
+      "threshold": 0.99
+    },
+    {
+      "name": "race_finished",
+      "state": "race_finished",
+      "file": "not-a-real-finished.png",
+      "roi": [0.4, 0.6, 0.2, 0.2],
+      "threshold": 0.99
+    }
+  ]
+}
